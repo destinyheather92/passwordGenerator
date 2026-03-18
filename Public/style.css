@@ -1,0 +1,63 @@
+body {
+  font-family: "Arial Narrow";
+}
+
+/* Styles the container that holds the password generator form  */
+fieldset {
+  width: 500px;
+  margin: 150px auto;
+  padding: 30px;
+  border: 40px solid rgb(222, 222, 255);
+  background-color: rgb(60, 12, 78);
+  color: white;
+}
+/* Styles the main title text: "PASSWORD GENERATOR" */
+h2 {
+  font-family: fantasy;
+  letter-spacing: 30px;
+  font-size: 30pt;
+  font-weight: 300;
+  text-align: center;
+  margin-top: 10px;
+}
+/* Styles the labels for each form option*/
+label {
+  line-height: 45px;
+  margin: 10px;
+}
+/* Styles the text box where the generated password appears  */
+#passwordMessage {
+  width: 99.9%;
+  margin-bottom: 20px;
+  line-height: 50px;
+  text-align: center;
+  font-size: 24pt;
+  background-color: rgb(26, 26, 44);
+  color: white;
+}
+/* Generic styling applied to all buttons with a class of button  */
+.button {
+  background-color: rgb(222, 222, 255);
+  padding: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  width: 99.9%;
+  font-size: 18pt;
+}
+/* Moves all input elements to the right side of the form */
+input {
+  float:right;
+  font-size: 18pt;
+}
+/* Controls the size of the checkbox squares - the selector slects all inputs with a type of checkbox  */
+input[type="checkbox"] {
+  height: 25px;
+  width: 25px;
+}
+/* Displays the password strength result message */
+p {
+  text-align: center;
+  font-size: 24pt;
+  margin-top: 175px;
+  margin-bottom: 15px;
+}

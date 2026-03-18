@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Defines character encoding so special characters display correctly -->
+    <meta charset="UTF-8" />
+    <!-- Makes the page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Page title shown in the browser tab -->
+    <title>Password Generator</title>
+    <!-- External stylesheet for layout and styling -->
+    <link rel="stylesheet" href="./Public/style.css" />
+  </head>
+  <body>
+    <!--Main password generator form. Users choose password length and character types, then generate a password or check its strength.-->
+    <!-- form submit button will refresh the page unless your the JS prevents default submission, which I have included -->
+    <form id="passwordGenerator" action="">
+      <!-- Fieldset groups related form controls together. Used here for both accessibility and visual styling. -->
+      <fieldset>
+        <h2>PASSWORD GENERATOR</h2>
+        <!-- Output field where the generated password will appear. Users can also manually enter a password here to check strength.  -->
+        <input
+          type="text"
+          name="password"
+          id="passwordMessage"
+          placeholder="password"
+        /><br />
+        <!-- User selects the desired password length.Minimum of 8 characters for security.Maximum of 124 to avoid overly long values. -->
+        <label for="passwordLength">Password Length</label>
+        <input
+          type="number"
+          name="passwordLength"
+          id="passwordLength"
+          min="8"
+          max="124"
+          required
+        /><br />
+        <!-- Character set options. These checkboxes determine which character pools the password generator will use.(Upper, lower, numbers, symbols) -->
+        <label for="upperCaseLetters">Includes UpperCase Letters</label>
+        <input type="checkbox" name="options" id="upperCaseLetters" /><br />
+        <label for="lowerCaseLetters">Includes LowerCase Letters</label>
+        <input type="checkbox" name="options" id="lowerCaseLetters" /><br />
+        <label for="numbers">Includes Numbers</label>
+        <input type="checkbox" name="options" id="numbers" /><br />
+        <label for="symbols">Includes Symbols</label>
+        <input type="checkbox" name="options" id="symbols" /><br />
+        <!--Submits the form and triggers the password generation. logic handled in script.js  -->
+        <input
+          class="button"
+          type="submit"
+          id="generateButton"
+          value="Generate Password"
+        /><br />
+        <!-- Check Password Strength -->
+        <input
+          class="button"
+          type="button"
+          id="passwordStrength"
+          value="Check Password Strength"
+        />
+        <!-- Button to Reset, Clears all inputs and resets the form to default state. -->
+        <input class="button" type="button" id="resetButton" value="Reset" />
+        <!-- Displays the result of the password strength. (weak,medium, or strong) -->
+        <p id="revealStrength"></p>
+      </fieldset>
+    </form>
+    <script src="./Public/Assets/script.js"></script>
+
+    <!-- Below is the same script code, without the comments for readability and personal preference -->
+    <!-- <script src="./Public/Assets/noComments.js"></script> -->
+  </body>
+</html>
